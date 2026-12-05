@@ -32,6 +32,8 @@ For more, explore [the *age-encryption* GitHub topic](https://github.com/topics/
 
 * [pyrage](https://github.com/woodruffw/pyrage) — Python bindings for rage.
 
+* [agecrypt](https://cran.r-project.org/package=agecrypt) ([GitHub](https://github.com/pedrobtz/agecrypt)) — R package built on the agec C implementation.
+
 * [Jagged](https://github.com/exceptionfactory/jagged) - Java library implementation.
 
 * 🧪 [kage](https://github.com/android-password-store/kage) — Work-in-progress implementation for Kotlin/JVM and Android.
