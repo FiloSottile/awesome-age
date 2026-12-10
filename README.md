@@ -126,7 +126,7 @@ The Go package [filippo.io/age/plugin](https://pkg.go.dev/filippo.io/age@v1.2.1-
 
 * ⭐️ [SOPS](https://github.com/mozilla/sops#encrypting-using-age) — Flexible and widely integrated secret manager.
 
-* [Sopsy](https://github.com/kigster/sopsy) — Rust-based CLI for managing repo's dev secrets via SOPS/age, with strong prefetence on hardware encryption, while still allowing via software. A unique feature is chain of custody: each developer may request to join but must be approved by an existing member. Keep dev secrets in Git, with Touch ID on Apple Silicon and YubiKey support.
+* [Sopsy](https://github.com/kigster/sopsy) — Rust CLI for managing encrypted dev secrets in Git via SOPS/age, with Touch ID, YubiKey, and software encryption support. Enforces chain of custody through existing-member approval of new developers.
 
 * [kustomize-age](https://github.com/jmhodges/kustomize-age) — Kustomize plugin for using age encrypted files in Secrets.
 
